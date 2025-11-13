@@ -1,0 +1,6 @@
+@Inno_Shop1_HostAddress = http://localhost:5105
+
+GET {{Inno_Shop1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
